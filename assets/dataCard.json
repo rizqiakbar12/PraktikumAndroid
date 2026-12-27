@@ -1,0 +1,36 @@
+{
+  "error": false,
+  "message": "Data kendaraan berhasil dimuat",
+  "posts": [
+    {
+      "id": 1,
+      "sumberGambar": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900&q=85",
+      "judul": "Porsche 911 Carrera",
+      "deskripsi": "Ikon mobil sport dengan desain elegan dan performa bertenaga."
+    },
+    {
+      "id": 2,
+      "sumberGambar": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900&q=85",
+      "judul": "Sport Coupe",
+      "deskripsi": "Tampilan coupe modern dengan karakter sporty dan dinamis."
+    },
+    {
+      "id": 3,
+      "sumberGambar": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900&q=85",
+      "judul": "Chevrolet Camaro",
+      "deskripsi": "Muscle car berkarakter kuat dengan desain yang ikonik."
+    },
+    {
+      "id": 4,
+      "sumberGambar": "https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=900&q=85",
+      "judul": "Premium SUV",
+      "deskripsi": "Kendaraan premium untuk kenyamanan perjalanan sehari-hari."
+    },
+    {
+      "id": 5,
+      "sumberGambar": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=900&q=85",
+      "judul": "Urban Performance",
+      "deskripsi": "Mobil modern untuk menemani aktivitas dan perjalanan di kota."
+    }
+  ]
+}
